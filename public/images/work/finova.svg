@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial,sans-serif" viewBox="0 0 520 400" ><rect width="520" height="400" fill="#cadeff"/>
+  <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#508bff"/><stop offset="1" stop-color="#3065ff" stop-opacity="0"/></linearGradient></defs>
+  <g transform="rotate(-5 260 200)"><rect x="61" y="80" width="406" height="264" fill="#88aff5" rx="23"/>
+  <rect x="57" y="69" width="406" height="264" fill="#091735" rx="23"/>
+  <path d="M83 117l10-24h9l-10 24zm15 0 7-17h9l-7 17z" fill="#649aff"/>
+  <text x="124" y="115" fill="white" font-size="25" font-weight="700">Finova</text>
+  <circle cx="424" cy="105" r="13" fill="#466efc"/>
+  <path stroke="#24324c" stroke-width="2" d="M85 141h349M85 177h349M85 213h349M85 249h349M85 285h349"/>
+  <path fill="url(#fade)" d="M85 275Q99 268 114 271T153 234T192 233T247 203T292 189T330 195T382 174T425 150V303H85Z"/>
+  <path stroke="#70bbff" stroke-width="5" stroke-linecap="round" fill="none" d="M85 275Q99 268 114 271T153 234T192 233T247 203T292 189T330 195T382 174T425 150"/>
+  <circle cx="425" cy="150" r="8" fill="#fff" stroke="#4990ec" stroke-width="4"/></g></svg>

@@ -1,0 +1,358 @@
+/* Local fonts keep the portfolio usable offline. */
+@font-face {
+  font-family: Fraunces;
+  src: url('/fonts/Fraunces_700Bold.woff') format('woff');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Fraunces;
+  src: url('/fonts/Fraunces_700Bold_Italic.woff') format('woff');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/DMSans_400Regular.woff') format('woff');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/DMSans_700Bold.woff') format('woff');
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --ink: #17120d;
+  --vermilion: #c72b17;
+  --paper: #ffebce;
+  --gutter: 5.3vw;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, p { margin: 0; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid #007565; outline-offset: 6px; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+/* Keep the full illustration in proportion so text sits in the blank space. */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  aspect-ratio: 1672 / 941;
+}
+.hero-art {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url('/images/kolkata.webp') center / cover no-repeat;
+}
+.petal {
+  position: absolute;
+  top: 7%;
+  width: clamp(7px, .75vw, 15px);
+  aspect-ratio: .67;
+  background: #ed4121;
+  border-radius: 80% 10% 80% 35%;
+  opacity: 0;
+}
+
+/* Top navigation */
+.masthead, .masthead nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.masthead {
+  padding: 0 var(--gutter);
+  height: 10%;
+}
+.monogram {
+  font: 700 clamp(1.55rem, 2.45vw, 4rem)/1 'DM Sans', sans-serif;
+  letter-spacing: -.1em;
+}
+.masthead nav {
+  gap: 2.9vw;
+  font-weight: 700;
+  font-size: clamp(1rem, 1.2vw, 1.6rem);
+}
+.masthead nav a { padding-block: .6em; }
+.masthead nav a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--vermilion);
+  text-underline-offset: 6px;
+}
+
+/* Editable title and button */
+.hero-copy {
+  position: absolute;
+  left: var(--gutter);
+  top: 16%;
+}
+.hero-copy h1 {
+  font: 700 10.9vw/.83 Fraunces, Georgia, serif;
+  letter-spacing: -.077em;
+  margin-left: -.04em;
+}
+.hero-copy em {
+  display: block;
+  width: fit-content;
+  color: var(--vermilion);
+  position: relative;
+  padding-right: .07em;
+}
+.swoosh {
+  position: absolute;
+  top: 92%;
+  left: 3%;
+  width: 104%;
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke: currentColor;
+  fill: none;
+}
+.hero-copy p {
+  font-size: clamp(1rem, 1.69vw, 2.8rem);
+  font-weight: 700;
+  letter-spacing: -.035em;
+  margin: 2.4vw 0 1.6vw;
+}
+.work-link {
+  display: inline-block;
+  border-radius: .64em;
+  padding: .85em 1.62em;
+  background: var(--ink);
+  color: #fff4db;
+  font-size: clamp(1rem, 1.26vw, 2rem);
+  font-weight: 700;
+}
+.work-link:hover { background: #a52919; }
+.intro {
+  border-top: 2px solid var(--ink);
+  padding: 5rem var(--gutter);
+  background: #fff6e5;
+}
+.intro h2 {
+  font: 700 clamp(2.5rem, 5vw, 5rem)/1.05 Fraunces, Georgia, serif;
+  letter-spacing: -.06em;
+}
+.intro p {
+  font-size: clamp(1.05rem, 1.5vw, 1.45rem);
+  max-width: 56ch;
+  line-height: 1.65;
+  margin-top: 1em;
+}
+
+/* On phones, the illustration becomes a second stage beneath the title. */
+@media (max-width: 760px) {
+  .hero {
+    aspect-ratio: auto;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(#ffefda, var(--paper) 50%);
+  }
+  .masthead { min-height: 4.4rem; }
+  .masthead nav { gap: 4vw; font-size: .95rem; }
+  .hero-copy {
+    position: relative;
+    left: auto;
+    top: auto;
+    padding: 1.85rem var(--gutter) 0;
+    text-align: center;
+  }
+  .hero-copy h1 { font-size: clamp(4.35rem, 18vw, 7.5rem); }
+  .hero-copy em { margin-inline: auto; }
+  .hero-copy p { margin: 1.5rem 0 1rem; font-size: clamp(1rem, 4.6vw, 1.35rem); }
+  .hero-art {
+    position: relative;
+    order: 3;
+    width: 100%;
+    aspect-ratio: 1.22;
+    margin-top: -.65rem;
+    background-position: 88% bottom;
+    mask-image: linear-gradient(transparent, black 13%);
+  }
+  .petal { top: 16%; }
+}
+
+@media (min-width: 761px) and (max-width: 980px) {
+  .hero-copy { top: 14%; }
+  .hero-copy p { margin-bottom: 1.2vw; }
+  .work-link { padding: .65em 1.15em; font-size: .94rem; }
+}
+
+/* KOLKATA NATURE ANIMATIONS */
+
+.kolkata-nature {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.falling-leaf {
+  position: absolute;
+  top: -3%;
+  width: var(--size);
+  height: calc(var(--size) * 1.8);
+  background: linear-gradient(
+    120deg, #174b36, #39775a, #123d2d
+  );
+  border-radius: 0 85% 0 85%;
+  box-shadow: inset 1px 0 #71947a;
+  opacity: 0;
+  animation: kolkata-leaf-fall
+    var(--duration) linear
+    var(--delay) infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes kolkata-leaf-fall {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+    opacity: 0;
+  }
+  8% {
+    opacity: .9;
+  }
+  30% {
+    transform: translate(45px, 30vh)
+      rotate(110deg);
+  }
+  60% {
+    transform: translate(-35px, 60vh)
+      rotate(240deg);
+    opacity: .85;
+  }
+  90% {
+    opacity: .6;
+  }
+  100% {
+    transform: translate(var(--drift), 110vh)
+      rotate(420deg);
+    opacity: 0;
+  }
+}
+
+.flying-bird {
+  position: absolute;
+  right: -8%;
+  width: clamp(22px, 3vw, 42px);
+  color: #201a13;
+  animation: kolkata-bird-flight
+    var(--flight-time) linear
+    var(--flight-delay) infinite;
+  will-change: transform;
+}
+
+.flying-bird svg {
+  display: block;
+  width: 100%;
+  fill: currentColor;
+  overflow: visible;
+}
+
+.bird-left-wing,
+.bird-right-wing {
+  transform-origin: 30px 19px;
+  animation: kolkata-wing-flap
+    .65s ease-in-out infinite alternate;
+}
+
+@keyframes kolkata-wing-flap {
+  from {
+    transform: scaleY(1);
+  }
+  to {
+    transform: scaleY(-.45);
+  }
+}
+
+@keyframes kolkata-bird-flight {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  35% {
+    transform: translate(-40vw, -18px);
+  }
+  70% {
+    transform: translate(-80vw, 12px);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-115vw, -30px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kolkata-nature {
+    display: none;
+  }
+}
+
+/* BENGALI SIGNATURE EMBLEM */
+
+a.monogram {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border: 1.5px solid #b82c20;
+    border-radius: 50%;
+    background: transparent;
+    color: #b82c20;
+    text-decoration: none;
+    transition: transform .4s ease;
+}
+
+a.monogram::after {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    border: 1px dashed currentColor;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.bengali-mark {
+    font-family: "Nirmala UI", "Noto Serif Bengali", serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+a.monogram:hover {
+    transform: scale(1.12);
+}
+
+a.monogram:hover::after {
+    animation: signature-spin 6s linear infinite;
+}
+
+@keyframes signature-spin {
+    to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    a.monogram:hover::after {
+        animation: none;
+    }
+}
