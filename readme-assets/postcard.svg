@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320">
+<rect width="1000" height="320" fill="#942b1d"/>
+<rect x="14" y="14" width="972" height="292" fill="none" stroke="#f6e7cb"/>
+<rect x="22" y="22" width="956" height="276" fill="none" stroke="#f6e7cb" opacity=".5"/>
+<g fill="#f6e7cb" font-family="Georgia">
+<text x="65" y="60" font-size="15" letter-spacing="4">CORRESPONDENCE / KOLKATA</text>
+<text x="65" y="122" font-size="43" font-weight="bold">Until we meet again.</text>
+<text x="65" y="162" font-size="19" font-style="italic">Designed with intention.</text>
+<text x="65" y="189" font-size="19" font-style="italic">Built with curiosity.</text>
+<text x="65" y="252" font-size="27">Oishi Paul</text>
+</g>
+<path d="M635 42V280" stroke="#f6e7cb" opacity=".6"/>
+<rect x="815" y="40" width="120" height="125" fill="#f6e7cb" stroke="#f6e7cb" stroke-width="6" stroke-dasharray="3 4"/>
+<rect x="824" y="49" width="102" height="107" fill="none" stroke="#942b1d"/>
+<text x="875" y="110" text-anchor="middle" font-size="46" fill="#942b1d">&#2448;</text>
+<text x="875" y="144" text-anchor="middle" font-size="11" font-family="monospace" fill="#942b1d">INDIA</text>
+<g transform="rotate(-15 765 130)" stroke="#f6e7cb" fill="none">
+<circle cx="765" cy="130" r="49" stroke-width="2"/>
+<circle cx="765" cy="130" r="42"/>
+<path d="M814 115H940 M814 130H940 M814 145H940"/>
+</g>
+<text x="765" y="127" font-family="monospace" font-size="11" text-anchor="middle" fill="#f6e7cb">KOLKATA</text>
+<text x="765" y="142" font-family="monospace" font-size="10" text-anchor="middle" fill="#f6e7cb">INDIA</text>
+<path d="M680 207H935 M680 239H935 M680 271H935" stroke="#f6e7cb" opacity=".5"/>
+</svg>

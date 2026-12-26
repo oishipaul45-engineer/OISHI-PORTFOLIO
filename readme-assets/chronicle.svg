@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350">
+<rect width="1000" height="350" rx="4" fill="#f6e7cb"/>
+<rect x="14" y="14" width="972" height="322" fill="none" stroke="#942b1d" stroke-width="2"/>
+<rect x="21" y="21" width="958" height="308" fill="none" stroke="#942b1d"/>
+<g fill="#942b1d" text-anchor="middle">
+<text x="500" y="57" font-family="Georgia" font-size="14" letter-spacing="6">EST. KOLKATA / INDIA</text>
+<text x="500" y="118" font-family="Georgia" font-size="48">&#2448;</text>
+<text x="500" y="185" font-family="Georgia" font-weight="bold" font-size="70">The Kolkata Chronicle</text>
+<text x="500" y="224" font-family="Georgia" font-size="23" font-style="italic">The creative world of Oishi Paul</text>
+</g>
+<path d="M60 75H940 M60 248H940" stroke="#942b1d"/>
+<g font-family="monospace" font-size="13" fill="#453528">
+<text x="65" y="270">VOL. 01</text>
+<text x="935" y="270" text-anchor="end">22.5726 N / 88.3639 E</text>
+</g>
+<g text-anchor="middle" font-family="Georgia" font-size="21" fill="#075c51">
+<text x="500" y="302" opacity="1">Engineering meets imagination.
+<animate attributeName="opacity" values="1;1;0;0;1" dur="12s" repeatCount="indefinite"/>
+</text>
+<text x="500" y="302" opacity="0">Rooted in heritage. Driven by curiosity.
+<animate attributeName="opacity" values="0;0;1;1;0" dur="12s" repeatCount="indefinite"/>
+</text>
+</g>
+<g fill="#942b1d">
+<path d="M45 165l8-14 8 14-8 14z"/>
+<path d="M939 165l8-14 8 14-8 14z"/>
+</g>
+</svg>
