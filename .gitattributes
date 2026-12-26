@@ -1,0 +1,5 @@
+*.jsx linguist-language=JavaScript linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.css linguist-language=CSS linguist-detectable=true
+*.html linguist-language=HTML linguist-detectable=true
+*.svg linguist-detectable=false
