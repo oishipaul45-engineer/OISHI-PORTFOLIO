@@ -17,7 +17,7 @@
 
 <br/>
 
-<a href="https://oishipaul.vercel.app/">
+<a href="https://oishi-portfolio.onrender.com/">
 <img src="https://img.shields.io/badge/EXPLORE_MY_WORLD-8C2418?style=for-the-badge&logo=vercel&logoColor=F9E6BF"/>
 </a>
 <a href="https://github.com/oishipaul45-engineer">
@@ -113,10 +113,10 @@ flowchart TD
 | 04 | **VERIDICT** | [Live Experience](https://veridict-ufj2.onrender.com/) |
 | 05 | **VYRA** | [Live Experience](https://vyra-889o.onrender.com/) |
 | 06 | **SONORA** | [GitHub Profile](https://github.com/oishipaul45-engineer) |
-| 07 | **SecondLife** | [Explore Portfolio](https://oishipaul.vercel.app/) |
-| 08 | **Credora** | [Explore Portfolio](https://oishipaul.vercel.app/) |
+| 07 | **SecondLife** | [Explore Portfolio](https://oishi-portfolio.onrender.com/) |
+| 08 | **Credora** | [Explore Portfolio](https://oishi-portfolio.onrender.com/) |
 | 09 | **UNVOX** | [Live Experience](https://unvox-web.onrender.com/) |
-| 10 | **FINOVA** | [Explore Portfolio](https://oishipaul.vercel.app/) |
+| 10 | **FINOVA** | [Explore Portfolio](https://oishi-portfolio.onrender.com/) |
 
 ---
 
@@ -286,7 +286,7 @@ npm run build
 
 <br/>
 
-<a href="https://oishipaul.vercel.app/">
+<a href="https://oishi-portfolio.onrender.com/">
 <img src="https://img.shields.io/badge/TAKE_THE_JOURNEY-C72B17?style=for-the-badge&logo=vercel&logoColor=F9E6BF"/>
 </a>
 
