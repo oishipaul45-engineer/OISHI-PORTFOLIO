@@ -79,7 +79,7 @@ function Stop({ project: p, position }) {
               aria-label={'View ' + p.name + ' on GitHub'}>View on GitHub</a>
           </div>
         </div>
-        <figure className="postcard">
+        <figure className="project-postcard">
           <div className="mount">
             <img src={import.meta.env.BASE_URL + 'images/stops/' + p.id + '.webp'}
               alt={p.art} loading={position < 2 ? 'eager' : 'lazy'} width="620" height="620" />
@@ -113,7 +113,7 @@ export default function Work() {
 
     media.add('(prefers-reduced-motion: no-preference)', () => {
       stops.forEach(stop => {
-        const frame = stop.querySelector('.postcard')
+        const frame = stop.querySelector('.project-postcard')
         gsap.from(frame, {
           y: 38, rotation: -3, ease: 'power1.out',
           scrollTrigger: { trigger: stop, start: 'top bottom', end: 'top 21%', scrub: 0.35 }

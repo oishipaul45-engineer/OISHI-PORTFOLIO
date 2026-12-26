@@ -242,7 +242,7 @@ body:has(.directory[open]) { overflow: hidden; }
 .action.outline { background: none; color: var(--print); }
 .action:hover { color: var(--stock); background: var(--accent); border-color: var(--accent); }
 .action:focus-visible { outline-color: var(--accent); }
-.postcard {
+.project-postcard {
   width: min(100%, max(20rem, 66svh), 40rem);
   margin: 0 auto;
 }
@@ -296,7 +296,7 @@ body:has(.directory[open]) { overflow: hidden; }
   .stop-label { order: 0; font-size: .83rem; }
   .copy h2 { order: 1; font-size: min(16cqi, var(--size)); margin-block: -.21em -.26em; }
   .copy h3 { order: 2; text-align: center; font-size: clamp(1.25rem, 5vw, 1.6rem); }
-  .postcard { order: 3; width: min(84%, 37svh, 21rem); }
+  .project-postcard { order: 3; width: min(84%, 37svh, 21rem); }
   .mount { box-shadow: 5px 6px 0 var(--accent); }
   .narrative { order: 4; margin: .5rem 0 0; font-size: 1.02rem; }
   .topics { order: 5; margin: -.4rem 0; justify-content: center; }
@@ -325,8 +325,67 @@ body:has(.directory[open]) { overflow: hidden; }
 @media (max-width: 760px) {
   .stop { padding-block: 2rem 2.4rem; }
   .spread { gap: 1.25rem; }
-  .postcard { width: min(83%, 33svh, 21rem); }
+  .project-postcard { width: min(83%, 33svh, 21rem); }
   .mount figcaption { letter-spacing: .035em; gap: .4rem; }
   .topics { gap: .4rem; font-size: .89rem; }
   .topics li { gap: .45rem; }
+}
+
+
+
+/* INDEPENDENT PROJECT ARTWORK */
+
+.work .stop .spread {
+  grid-template-columns: 46% 48%;
+}
+
+.work .stop .project-postcard {
+  display: block;
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  box-sizing: border-box;
+  justify-self: center;
+}
+
+.work .stop .project-postcard .mount {
+  display: block;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+}
+
+.work .stop .project-postcard img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+@media (max-width: 1100px) {
+  .work .stop .project-postcard {
+    max-width: 480px;
+  }
+}
+
+@media (max-width: 760px) {
+  .work .stop .spread {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .work .stop .project-postcard {
+    order: 3;
+    width: 88%;
+    max-width: 400px;
+  }
 }
