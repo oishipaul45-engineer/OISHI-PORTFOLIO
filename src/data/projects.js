@@ -103,5 +103,15 @@ export const projects = [
     demo: 'https://finova-a6602.web.app/',
     art: 'An open ledger, calculator and rupee coins overlook the flower market and Howrah Bridge.',
     accent: '#9d3418', paper: '#ffedc2', size: 22
+  },
+  {
+    id: 'auris', name: 'AURIS', repo: 'AURIS',
+    purpose: 'Beyond Listening',
+    location: 'Maidan',
+    text: 'Ever missed a friend calling your name through your headphones? I built AURIS to pause the music when it hears your name and resume after two quiet seconds. Try it with your own song.',
+    topics: ['Python', 'Sherpa-ONNX', 'React', 'Web Audio'],
+    demo: 'https://auris-ly28.onrender.com/',
+    art: 'A listener in headphones turns towards a friend calling across the Maidan, with Victoria Memorial in the distance.',
+    accent: '#d7fa76', paper: '#10130f', ink: '#f5f2df', size: 21
   }
 ]
